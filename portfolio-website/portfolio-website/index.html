@@ -1,32 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="styles/style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kris Portfolio</title>
+
+    <!-- CSS link (important!) -->
+    <link rel="stylesheet" href="styles/style.css">
 </head>
+
 <body>
+
   <header>
-    <h1>Welcome to My Portfolio</h1>
+    <h1>Krisana Polyotha</h1>
+
     <nav>
       <a href="index.html">Home</a>
       <a href="projects.html">Projects</a>
       <a href="contact.html">Contact</a>
+
+      <div class="dropdown">
+        <button class="dropbtn">More</button>
+        <div class="dropdown-content">
+          <a href="#">Blog</a>
+          <a href="#">Links</a>
+          <a href="#">About</a>
+        </div>
+      </div>
     </nav>
+
+    <button id="darkModeToggle">Dark Mode</button>
   </header>
 
-  <main>
-    <section>
-      <h2>About Me</h2>
-      <p>Hello! I’m Krisana — this is my first portfolio project.</p>
-    </section>
-  </main>
+  <section id="hero">
+    <h2>Hello, I’m Kris</h2>
+    <p>I build simple and modern websites while learning HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <section id="featured-projects">
+    <h2>Featured Projects</h2>
+
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <img src="images/project1.jpg" alt="Project 1">
+        <h3>Project Title 1</h3>
+        <p>A short description about what the project does.</p>
+        <p class="tech">HTML · CSS · JavaScript</p>
+      </article>
+
+      <article class="project-card">
+        <img src="images/project2.jpg" alt="Project 2">
+        <h3>Project Title 2</h3>
+        <p>A short description about what the project does.</p>
+        <p class="tech">HTML · CSS</p>
+      </article>
+
+      <article class="project-card">
+        <img src="images/project3.jpg" alt="Project 3">
+        <h3>Project Title 3</h3>
+        <p>A short description about what the project does.</p>
+        <p class="tech">JavaScript</p>
+      </article>
+
+    </div>
+  </section>
 
   <footer>
-    <p>&copy; 2025 Krisana Polyotha</p>
+    <p>© 2025 Krisana Polyotha</p>
   </footer>
 
+  <!-- JavaScript should be here -->
   <script src="scripts/script.js"></script>
+
 </body>
 </html>
